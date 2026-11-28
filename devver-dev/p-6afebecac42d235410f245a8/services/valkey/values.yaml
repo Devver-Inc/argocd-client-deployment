@@ -1,0 +1,29 @@
+project:
+  id: 6afebecac42d235410f245a8
+name: p-6afebecac42d235410f245a8-valkey
+image:
+  repository: valkey/valkey
+  tag: 9.0-alpine
+args:
+  - sh
+  - '-c'
+  - >-
+    printf "requirepass %s\n" "$VALKEY_PASSWORD" > /tmp/valkey.conf && chown 999
+    /tmp/valkey.conf && chmod 400 /tmp/valkey.conf && exec docker-entrypoint.sh
+    valkey-server /tmp/valkey.conf --appendonly yes --maxmemory 384mb
+    --maxmemory-policy noeviction
+ports:
+  - name: valkey
+    port: 6379
+secretEnv:
+  vaultKey: valkey
+volume:
+  path: /data
+  size: 2Gi
+resources:
+  requests:
+    cpu: 125m
+    memory: 512Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
