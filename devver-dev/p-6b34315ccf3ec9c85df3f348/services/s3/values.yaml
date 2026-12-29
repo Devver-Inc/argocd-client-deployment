@@ -1,0 +1,25 @@
+project:
+  id: 6b34315ccf3ec9c85df3f348
+name: s3
+image:
+  repository: rustfs/rustfs
+  tag: 1.0.7
+ports:
+  - name: http
+    port: 9000
+  - name: console
+    port: 9001
+    host: s3-console--6b34315ccf3ec9c85df3f348.preview.dev.devver.app
+links: []
+secretEnv:
+  vaultKey: services/s3
+volume:
+  path: /data
+  size: 2Gi
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
