@@ -1,0 +1,14 @@
+# URLs des déploiements créés avant la 3.0.0. Écrit à la migration, pas par le backend.
+legacyHosts:
+  - >-
+    0a565b54-94aa-4e95-b869-6edc4152dc9d--6afebecac42d235410f245a8.preview.dev.devver.app
+  - >-
+    2be15015-51b7-468b-8d56-03b9866170ae--6afebecac42d235410f245a8.preview.dev.devver.app
+  - >-
+    4d7f9e0c-18bb-42f0-a628-d21ec26b32c1--6afebecac42d235410f245a8.preview.dev.devver.app
+  - >-
+    55ed9d50-49f5-4ca9-8539-775f31ecb838--6afebecac42d235410f245a8.preview.dev.devver.app
+  - >-
+    595637e2-e52b-4cfb-a2f9-6e64588d57fd--6afebecac42d235410f245a8.preview.dev.devver.app
+  - >-
+    e2cf369d-1fe0-4834-b8dc-b68d3d9a781d--6afebecac42d235410f245a8.preview.dev.devver.app

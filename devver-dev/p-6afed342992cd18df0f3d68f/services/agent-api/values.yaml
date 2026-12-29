@@ -1,0 +1,27 @@
+project:
+  id: 6afed342992cd18df0f3d68f
+name: agent-api
+agent: true
+ports:
+  - name: http
+    port: 80
+    hostRegexp: ^[a-z0-9-]+--api--6afed342992cd18df0f3d68f\.preview\.dev\.devver\.app$
+  - name: api
+    port: 8080
+env:
+  DEVVER_PROJECT_ID: 6afed342992cd18df0f3d68f
+  DEVVER_ORGANIZATION_ID: 4g89zxzzj7cj
+  DEVVER_SERVICE_NAME: api
+  DEVVER_PREVIEW_DOMAIN: preview.dev.devver.app
+  DEVVER_WIDGET_URL: >-
+    https://cdn.jsdelivr.net/gh/Devver-Inc/overlay@dev/public/devver-overlay.iife.js
+  DEVVER_BACKEND_URL: http://backend-service.devver-backend-service.svc.cluster.local:3000/api/v1
+secretEnv:
+  vaultKey: app
+resources:
+  requests:
+    cpu: 150m
+    memory: 384Mi
+  limits:
+    cpu: 1000m
+    memory: 1152Mi

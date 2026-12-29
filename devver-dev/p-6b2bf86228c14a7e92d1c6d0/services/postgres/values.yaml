@@ -1,6 +1,6 @@
 project:
   id: 6b2bf86228c14a7e92d1c6d0
-name: p-6b2bf86228c14a7e92d1c6d0-postgres
+name: postgres
 image:
   repository: postgres
   tag: 18-alpine
@@ -12,23 +12,19 @@ args:
   - max_connections=100
   - '-c'
   - max_wal_size=512MB
-env:
-  PGDATA: /var/lib/postgresql/data/pgdata
-  POSTGRES_DB: postgres
 ports:
   - name: postgres
     port: 5432
+links: []
 secretEnv:
-  vaultKey: postgres
+  vaultKey: services/postgres
 volume:
   path: /var/lib/postgresql
   size: 5Gi
-shm:
-  sizeLimit: 256Mi
 resources:
   requests:
-    cpu: 250m
-    memory: 1536Mi
+    cpu: 200m
+    memory: 512Mi
   limits:
     cpu: 1000m
-    memory: 1536Mi
+    memory: 1024Mi
