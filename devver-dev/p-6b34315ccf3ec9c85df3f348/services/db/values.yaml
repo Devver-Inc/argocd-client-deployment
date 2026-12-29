@@ -1,0 +1,22 @@
+project:
+  id: 6b34315ccf3ec9c85df3f348
+name: db
+image:
+  repository: postgres
+  tag: 17-alpine
+ports:
+  - name: postgres
+    port: 5432
+links: []
+secretEnv:
+  vaultKey: services/db
+volume:
+  path: /var/lib/postgresql/data
+  size: 2Gi
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
