@@ -1,0 +1,21 @@
+project:
+  id: 6b2bf86228c14a7e92d1c6d0
+name: adminer
+image:
+  repository: adminer
+  tag: '5'
+ports:
+  - name: http
+    port: 8080
+    host: adminer--6b2bf86228c14a7e92d1c6d0.preview.dev.devver.app
+links:
+  - postgres
+secretEnv:
+  vaultKey: services/adminer
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
