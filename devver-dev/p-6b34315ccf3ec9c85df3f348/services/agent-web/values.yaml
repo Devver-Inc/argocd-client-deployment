@@ -20,8 +20,8 @@ secretEnv:
   vaultKey: app
 resources:
   requests:
-    cpu: 150m
-    memory: 384Mi
+    cpu: 300m
+    memory: 768Mi
   limits:
-    cpu: 1000m
-    memory: 1152Mi
+    cpu: 2000m
+    memory: 2176Mi
