@@ -1,0 +1,38 @@
+organization:
+  id: ltupxc0ikcwe
+  name: Gabriel Morais
+project:
+  id: 6b34d6d91050c1e7984e45fe
+  name: tmp-private-image-test
+imagePullSecrets:
+  - name: ghcr-secret
+container:
+  port: 80
+  type: app
+  command: []
+  args: []
+  env:
+    DEVVER_PROJECT_ID: 6b34d6d91050c1e7984e45fe
+quota:
+  memory: 5632Mi
+  cpu: 1125m
+  storage: 25Gi
+resources:
+  requests:
+    memory: 128Mi
+    cpu: 50m
+  limits:
+    memory: 512Mi
+    cpu: 500m
+persistence:
+  enabled: true
+  app:
+    size: 5Gi
+    mountPath: /app
+    storageClass: nfs-devver-prod
+replicaCount: 1
+ports:
+  http: 80
+  https: 443
+labels: {}
+annotations: {}
