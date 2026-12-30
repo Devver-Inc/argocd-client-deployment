@@ -9,6 +9,8 @@ ports:
     port: 80
     host: priv--6b34315ccf3ec9c85df3f348.preview.dev.devver.app
 links: []
+registryAuth:
+  vaultKey: registries
 resources:
   requests:
     cpu: 100m
