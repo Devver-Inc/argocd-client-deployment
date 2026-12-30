@@ -1,0 +1,18 @@
+project:
+  id: 6b34d6d91050c1e7984e45fe
+name: pub
+image:
+  repository: traefik/whoami
+  tag: v1.10.3
+ports:
+  - name: http
+    port: 80
+    host: pub--6b34d6d91050c1e7984e45fe.preview.dev.devver.app
+links: []
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
